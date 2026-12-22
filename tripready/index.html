@@ -1,404 +1,145 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TripReady Privacy Policy</title>
-  <link rel="canonical" href="https://tazegullu.com/privacy/tripready/" />
-  <meta name="description" content="Privacy Policy for the TripReady mobile app." />
-
-  <style>
-    :root {
-      --background: #f6f8f7;
-      --surface: #ffffff;
-      --text: #17211f;
-      --muted: #66736f;
-      --primary: #0f766e;
-      --primary-soft: #e0f2f1;
-      --border: #dbe5e2;
-      --shadow: rgba(15, 23, 42, 0.08);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--background);
-      color: var(--text);
-      line-height: 1.65;
-    }
-
-    .page {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 40px 18px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      box-shadow: 0 16px 40px var(--shadow);
-      overflow: hidden;
-    }
-
-    .hero {
-      padding: 42px 34px;
-      background: linear-gradient(135deg, #0f766e, #0d9488);
-      color: #ffffff;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.16);
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(30px, 5vw, 46px);
-      line-height: 1.1;
-      letter-spacing: -0.04em;
-    }
-
-    .hero p {
-      max-width: 680px;
-      margin: 18px 0 0;
-      color: #dff5f2;
-      font-size: 17px;
-    }
-
-    .content {
-      padding: 34px;
-    }
-
-    .updated {
-      display: inline-block;
-      margin-bottom: 26px;
-      padding: 10px 14px;
-      border-radius: 14px;
-      background: var(--primary-soft);
-      color: var(--primary);
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    section {
-      padding: 22px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    section:first-of-type {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    h2 {
-      margin: 0 0 12px;
-      font-size: 22px;
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-    }
-
-    p {
-      margin: 0 0 14px;
-    }
-
-    ul {
-      margin: 10px 0 16px;
-      padding-left: 22px;
-    }
-
-    li {
-      margin: 6px 0;
-    }
-
-    .note {
-      padding: 16px;
-      border-radius: 16px;
-      background: #f8faf9;
-      border: 1px solid var(--border);
-      color: var(--muted);
-    }
-
-    .contact {
-      display: inline-flex;
-      align-items: center;
-      padding: 10px 14px;
-      border-radius: 999px;
-      background: var(--primary-soft);
-      color: var(--primary);
-      font-weight: 700;
-      text-decoration: none;
-      word-break: break-word;
-    }
-
-    .footer {
-      margin-top: 18px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    a {
-      color: var(--primary);
-    }
-
-    @media (max-width: 640px) {
-      .page {
-        padding: 20px 12px;
-      }
-
-      .hero {
-        padding: 32px 22px;
-      }
-
-      .content {
-        padding: 24px 20px;
-      }
-
-      h2 {
-        font-size: 20px;
-      }
-
-      .contact {
-        display: flex;
-        width: 100%;
-        justify-content: center;
-        text-align: center;
-        border-radius: 16px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packvana: Gizlilik Politikası / Privacy Policy</title>
+<link rel="canonical" href="https://tazegullu.com/privacy/tripready/">
+<style>
+  body { margin: 0 auto; padding: 1rem; max-width: 40rem; font-family: system-ui, sans-serif; line-height: 1.55; color: #1b1b1f; background: #ffffff; overflow-wrap: anywhere; }
+  nav { display: flex; gap: 1rem; margin-bottom: 1rem; }
+  nav a { color: #0b57d0; font-weight: 600; }
+  h1 { font-size: 1.5rem; margin: 0 0 1rem; }
+  h2 { font-size: 1.25rem; margin: 1.5rem 0 0.5rem; }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 0.25rem; }
+  p, ul { margin: 0.5rem 0; }
+  ul { padding-left: 1.25rem; }
+  code { font-family: ui-monospace, monospace; font-size: 0.95em; }
+  section { padding-bottom: 1rem; }
+  section + section { border-top: 1px solid #c9c9d0; padding-top: 1rem; }
+</style>
 </head>
-
 <body>
-  <main class="page">
-    <article class="card">
-      <header class="hero">
-        <div class="badge">🧳 TripReady</div>
-        <h1>Privacy Policy</h1>
-        <p>
-          This Privacy Policy explains how the TripReady mobile application handles user data.
-        </p>
-      </header>
+<h1>Packvana Gizlilik Politikası / Privacy Policy</h1>
+<nav>
+  <a href="#tr">Türkçe</a>
+  <a href="#en">English</a>
+</nav>
 
-      <div class="content">
-        <div class="updated">Last updated: June 19, 2026</div>
+<section id="tr" lang="tr">
+<h2>Türkçe</h2>
 
-        <section>
-          <p>
-            TripReady is a packing and travel checklist app designed to help users create trip checklists,
-            packing lists, travel document reminders and before-you-go task lists.
-          </p>
-          <p>
-            TripReady does not require an account, does not use cloud sync and does not send trip or checklist
-            data to an external server.
-          </p>
-        </section>
+<p>Son güncelleme: 2026-12-13</p>
 
-        <section>
-          <h2>1. Personal Data Collected</h2>
-          <p>
-            TripReady does not ask users to provide their name, surname, email address, phone number, location,
-            identity information, account information or similar personal data.
-          </p>
-          <p>
-            The app does not include user registration, login, membership or account creation.
-          </p>
-        </section>
+<p>Packvana bir bavul ve seyahat hazırlık listesi uygulamasıdır. Hesap gerekmez. Geliştiricinin seyahat verini tuttuğu bir sunucu yoktur.</p>
 
-        <section>
-          <h2>2. Trip and Checklist Information Entered in the App</h2>
-          <p>
-            Users may enter trip-related information inside the app, such as:
-          </p>
-          <ul>
-            <li>Trip name</li>
-            <li>Destination</li>
-            <li>Travel date</li>
-            <li>Trip duration</li>
-            <li>Number of travelers</li>
-            <li>Selected packing list type</li>
-            <li>Custom packing list names</li>
-            <li>Custom checklist items</li>
-            <li>Checklist progress</li>
-          </ul>
-          <p>
-            This information is used only to create and manage packing and travel checklists on the user’s device.
-          </p>
-          <p>This information:</p>
-          <ul>
-            <li>Is stored locally on the user’s device</li>
-            <li>Is not sent to an external server</li>
-            <li>Is not shared with third parties</li>
-            <li>Is not sold, rented or used for advertising</li>
-            <li>Is not used to identify or track the user</li>
-          </ul>
-        </section>
+<h3>Cihazında saklananlar</h3>
+<p>Seyahatler (ad, gidilecek yer, tarih, yolcular, çantalar, liste, notlar, alınmış hava durumu bilgisi), özel şablonların ve dil seçimin uygulamanın cihazdaki yerel deposunda tutulur.</p>
 
-        <section>
-          <h2>3. Local Storage</h2>
-          <p>
-            TripReady stores trips, packing lists, custom checklist items, checklist progress and language
-            preferences locally on the user’s device.
-          </p>
-          <p>
-            Because the app does not use cloud sync, this data is not automatically backed up or synchronized
-            between devices by TripReady.
-          </p>
-          <p>
-            If the user deletes the app or resets the app data, locally stored TripReady data may be deleted.
-          </p>
-        </section>
+<h3>Hava durumu</h3>
+<p>Yalnız hava durumu kartına dokunduğunda Open-Meteo hizmetine HTTPS ile istek gönderilir:</p>
+<ul>
+  <li>Yazdığın gidilecek yer metni <code>geocoding-api.open-meteo.com</code> adresine gider.</li>
+  <li>Dönen enlem ve boylam <code>api.open-meteo.com</code> adresine gider.</li>
+  <li>Her istekte IP adresin karşı tarafça görülür.</li>
+</ul>
+<p>Seyahat adı, tarih ve liste gönderilmez. Cihaz konumun okunmaz. Sonuç cihazında saklanır. Open-Meteo'nun koşulları: https://open-meteo.com/en/terms</p>
 
-        <section>
-          <h2>4. Data Sharing</h2>
-          <p>
-            TripReady does not share, sell, rent or transfer user data to third parties.
-          </p>
-          <p>
-            The app does not use user data for behavioral advertising, profiling, tracking or analytics.
-          </p>
-        </section>
+<h3>Bildirimler</h3>
+<p>Hatırlatıcıya dokunduğunda bildirim izni istenir. Bildirimler cihazında yerel olarak zamanlanır (kalkıştan 7, 3 ve 1 gün önce, saat 10:00), başlıkta seyahat adı yer alır ve metin İngilizcedir. Push sunucusu ve bildirim anahtarı (token) kullanılmaz.</p>
 
-        <section>
-          <h2>5. Advertising and Analytics</h2>
-          <p>This version of TripReady does not include:</p>
-          <ul>
-            <li>Advertising SDKs</li>
-            <li>Analytics SDKs</li>
-            <li>User tracking tools</li>
-            <li>Behavioral profiling</li>
-            <li>Remote data collection systems</li>
-            <li>Cloud backend services</li>
-          </ul>
-          <p>
-            If advertising, analytics, crash reporting, cloud sync or similar third-party services are added in
-            a future version, this Privacy Policy will be updated accordingly.
-          </p>
-        </section>
+<h3>Takvim</h3>
+<p>"Takvime ekle" dediğinde takvim izni istenir. Yazılabilir bir takvim bulmak için cihazdaki takvim listesi okunur; etkinliğe seyahat adı, yer, tarihler ve "Trip planned with Packvana" notu yazılır. Mevcut etkinliklerin okunmaz. Takvimin bir hesaba (ör. Google) eşitleniyorsa o sağlayıcı etkinliği alır.</p>
 
-        <section>
-          <h2>6. Permissions</h2>
-          <p>
-            TripReady does not request access to sensitive device permissions such as:
-          </p>
-          <ul>
-            <li>Location</li>
-            <li>Camera</li>
-            <li>Microphone</li>
-            <li>Contacts</li>
-            <li>Calendar</li>
-            <li>SMS</li>
-            <li>Photos</li>
-            <li>Files</li>
-            <li>Bluetooth</li>
-            <li>Health data</li>
-          </ul>
-          <p>
-            The app is designed to work as an offline checklist utility without requiring sensitive device access.
-          </p>
-        </section>
+<h3>Paylaşım ve PDF</h3>
+<p>Paylaştığında sistemin paylaşım penceresi açılır. Metin; seyahat adını, yeri ve listeyi (işaretler ve adetlerle) içerir. PDF; adı, yeri, başlangıç tarihini ve listeyi içerir ve cihazında üretilir. Nereye gönderileceğini sen seçersin.</p>
 
-        <section>
-          <h2>7. Children’s Privacy</h2>
-          <p>
-            TripReady is a general travel checklist utility.
-          </p>
-          <p>
-            The app does not knowingly collect personal data from children. Since TripReady does not require an
-            account and does not collect personal data, children are not asked to submit personal information
-            through the app.
-          </p>
-          <p>
-            If a parent or guardian believes that a child has contacted the developer and provided personal
-            information by email, they may contact the developer to request deletion of that information.
-          </p>
-        </section>
+<h3>Yedek dosyası ve geri yükleme</h3>
+<p>Yedek dışa aktardığında bütün seyahatlerin (notlar ve yolcu adları dahil) şifresiz bir JSON dosyası olarak uygulama önbelleğine yazılır ve paylaşım penceresi açılır; hedefi sen seçersin. Dosyayı güvenli bir yerde sakla. Özel şablonlar yedeğe girmez. Geri yüklemede sistem dosya seçicisinden seçtiğin dosya yalnız cihazında okunur (en çok 10 MB).</p>
 
-        <section>
-          <h2>8. Support and Contact by Email</h2>
-          <p>
-            If a user contacts the developer by email for support, feedback or questions, the user’s email address
-            and message content may be used only to respond to that request.
-          </p>
-          <p>
-            Such email communication is not used for marketing, advertising or profiling.
-          </p>
-          <p>
-            Support emails may be retained as needed to respond to the user or comply with legal obligations.
-          </p>
-        </section>
+<h3>Geri bildirim ve bağlantılar</h3>
+<ul>
+  <li>Geri bildirim, e-posta uygulamanı açar. E-postayı gönderirsen adresini ve yazdıklarını alırız.</li>
+  <li>Gizlilik sayfası bağlantısı <code>tazegullu.com</code> adresini açar.</li>
+  <li>Puanlama bağlantısı Android'de <code>play.google.com</code> adresini açar.</li>
+</ul>
+<p>Bu sitelerde ve uygulamalarda kendi gizlilik koşulları geçerlidir.</p>
 
-        <section>
-          <h2>9. Data Deletion</h2>
-          <p>
-            TripReady does not create user accounts and does not store user data on an external server.
-          </p>
-          <p>Users can delete locally stored app data by:</p>
-          <ul>
-            <li>Using the reset option inside the app, where available</li>
-            <li>Deleting trips or custom lists inside the app</li>
-            <li>Removing the app from their device</li>
-          </ul>
-          <p>
-            If a user has contacted the developer by email and wants that email communication deleted, they may
-            contact the developer using the email address below.
-          </p>
-        </section>
+<h3>Android sistem yedeği</h3>
+<p>Cihazında Android yedeklemesi açıksa Android, uygulama verisini Google hesabına yedekleyebilir. Bunu cihaz ayarlarından yönetirsin.</p>
 
-        <section>
-          <h2>10. Security</h2>
-          <p>
-            TripReady is designed to keep trip and checklist data on the user’s device.
-          </p>
-          <p>
-            However, no digital storage method can be guaranteed to be completely secure. Users are responsible
-            for keeping their own devices secure.
-          </p>
-        </section>
+<h3>Bulut eşitleme</h3>
+<p>Giriş isteğe bağlıdır, yalnız (iOS'ta) yedekleme içindir ve uygulamayı kullanmak için gerekmez. Bu sürümde sunucu yapılandırılmadığı için Apple ile giriş sunulmaz ve veri gönderilmez. Sunucu açılırsa gönderilen tek kimlik Apple'ın verdiği kullanıcı kimliği ve seyahatlerdir. Android'de giriş yoktur.</p>
 
-        <section>
-          <h2>11. Changes to This Privacy Policy</h2>
-          <p>
-            This Privacy Policy may be updated from time to time.
-          </p>
-          <p>
-            If changes are made, the updated Privacy Policy will be published on this page and the “Last updated”
-            date will be revised.
-          </p>
-        </section>
+<h3>Reklam, analitik ve izleme</h3>
+<p>Reklam, analitik hizmeti ve izleme yoktur.</p>
 
-        <section>
-          <h2>12. Contact</h2>
-          <p>
-            For questions, requests or feedback about this Privacy Policy, you can contact the developer at:
-          </p>
-          <a class="contact" href="mailto:ariftazegullu.developer@gmail.com">
-            ariftazegullu.developer@gmail.com
-          </a>
-        </section>
+<h3 id="hesap-silme">Verini silme</h3>
+<p>Seyahatleri tek tek silebilir, Ayarlar'dan tüm seyahatleri temizleyebilir ya da uygulamayı kaldırabilirsin.</p>
+<p>Hesabını ve verilerini silmek için Ayarlar &gt; Uygulama &gt; "Hesabımı ve verilerimi sil" yolunu kullan. Cihazdaki tüm seyahatler, özel şablonlar, ayarlar ve giriş bilgisi silinir, planlı hatırlatıcılar iptal edilir ve uygulama ilk açılış durumuna döner. Giriş yapılmışsa sunucudaki kopya da silinir; sunucudaki kopya silinemezse (ör. bağlantı yoksa) hiçbir şey silinmez ve işlemi tekrar denersin.</p>
+<p>Uygulamaya erişemiyorsan web yolu: <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a> adresine "Verilerimi sil / Delete my data" konulu bir mesaj gönder.</p>
+<p>Dışa aktardığın dosyalar ve takvim etkinlikleri kalır; onları ayrıca silmelisin. Kurulmuş hatırlatıcılar seyahat silinince iptal edilmez; hesap ve veri silmede ise iptal edilir. Bildirimleri cihaz ayarlarından kapatabilirsin. Android sistem yedeğindeki kopya Google hesabının yedek ayarlarından yönetilir.</p>
 
-        <div class="note">
-          TripReady is an offline-first checklist utility. It does not provide official visa, passport, legal or
-          travel eligibility advice.
-        </div>
-      </div>
-    </article>
+<h3>İletişim</h3>
+<p>Sorular için: <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a></p>
+</section>
 
-    <footer class="footer">
-      © 2026 TripReady. All rights reserved.
-    </footer>
-  </main>
+<section id="en" lang="en">
+<h2>English</h2>
+
+<p>Last updated: 2026-12-13</p>
+
+<p>Packvana is a packing and trip preparation checklist app. No account is needed. There is no developer server that stores your trip data.</p>
+
+<h3>Stored on your device</h3>
+<p>Trips (name, destination, date, travelers, bags, checklist, notes, fetched weather information), your custom templates and your language choice are kept in the app's local storage on your device.</p>
+
+<h3>Weather</h3>
+<p>Only when you tap the weather card, requests are sent over HTTPS to the Open-Meteo service:</p>
+<ul>
+  <li>The destination text you typed goes to <code>geocoding-api.open-meteo.com</code>.</li>
+  <li>The returned latitude and longitude go to <code>api.open-meteo.com</code>.</li>
+  <li>Your IP address is visible to the receiving side with each request.</li>
+</ul>
+<p>The trip name, date and checklist are not sent. Your device location is not read. The result is stored on your device. Open-Meteo terms: https://open-meteo.com/en/terms</p>
+
+<h3>Notifications</h3>
+<p>When you tap the reminder button, notification permission is requested. Notifications are scheduled locally on your device (7, 3 and 1 days before departure, at 10:00), the title contains the trip name and the text is in English. No push server or push token is used.</p>
+
+<h3>Calendar</h3>
+<p>When you choose "Add to calendar", calendar permission is requested. The list of calendars on your device is read to find a writable one; the event gets the trip name, destination, dates and the note "Trip planned with Packvana". Your existing events are not read. If that calendar syncs to an account (for example Google), that provider receives the event.</p>
+
+<h3>Sharing and PDF</h3>
+<p>Sharing opens the system share sheet. The text contains the trip name, destination and checklist (with check marks and quantities). The PDF contains the name, destination, start date and checklist, and is created on your device. You choose where it goes.</p>
+
+<h3>Backup file and restore</h3>
+<p>Exporting a backup writes all your trips (including notes and traveler names) to an unencrypted JSON file in the app cache and opens the share sheet; you choose the destination. Keep the file somewhere safe. Custom templates are not included. When restoring, the file you pick in the system file picker is read only on your device (10 MB at most).</p>
+
+<h3>Feedback and links</h3>
+<ul>
+  <li>Feedback opens your email app. If you send the message, we receive your address and what you wrote.</li>
+  <li>The privacy page link opens <code>tazegullu.com</code>.</li>
+  <li>The rating link opens <code>play.google.com</code> on Android.</li>
+</ul>
+<p>Those sites and apps apply their own privacy terms.</p>
+
+<h3>Android system backup</h3>
+<p>If Android backup is turned on, Android may back up the app data to your Google account. You can manage this in your device settings.</p>
+
+<h3>Cloud sync</h3>
+<p>Sign-in is optional, only for backup (on iOS), and is not needed to use the app. No server is configured in this version, so Sign in with Apple is not offered and no data is sent. If a server is turned on, the only identity sent is the user ID Apple provides, together with your trips. There is no sign-in on Android.</p>
+
+<h3>Advertising, analytics and tracking</h3>
+<p>There is no advertising, no analytics service and no tracking.</p>
+
+<h3 id="delete-account">Deleting your data</h3>
+<p>You can delete trips one by one, clear all trips in Settings, or uninstall the app.</p>
+<p>To delete your account and data, use Settings &gt; App &gt; "Delete my account and data". All trips, custom templates, settings and sign-in details on the device are deleted, scheduled reminders are cancelled, and the app returns to its first-launch state. If you signed in, the copy on the server is deleted too; if the server copy cannot be deleted (for example, with no connection), nothing is deleted and you can try again.</p>
+<p>If you cannot access the app, use the web route: send a message to <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a> with the subject "Verilerimi sil / Delete my data".</p>
+<p>Files you exported and calendar events remain; delete them separately. Scheduled reminders are not cancelled when a trip is deleted; when you delete your account and data they are cancelled. You can turn notifications off in your device settings. A copy in Android system backup is managed in your Google account backup settings.</p>
+
+<h3>Contact</h3>
+<p>Questions: <a href="mailto:ariftazegullu.developer@gmail.com">ariftazegullu.developer@gmail.com</a></p>
+</section>
 </body>
 </html>

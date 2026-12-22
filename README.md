@@ -5,7 +5,20 @@ Privacy policies for the apps published under tazegullu.com. One folder per app;
 | Folder | App |
 |---|---|
 | `yks/` | YKS Puan ve Tercih Asistanı |
-| `tripready/` | TripReady Checklist |
-| `kaskavo/` | Kaskavo |
+| `tripready/` | Packvana |
+| `kaskavo/` | Geode |
+| `expense/` | Maaş Planım |
+| `solisa/` | Solisa |
+| `bordano/` | Bordano |
+| `towout/` | Tow Out |
+| `zimiz/` | Zimiz |
+| `vireto/` | Vireto |
+| `molubo/` | Molubo |
+| `lumiza/` | Lumiza |
+| `tipolo/` | Tipolo |
+| `dublona/` | Dublona |
+| `zefano/` | Zefano |
+| `kenet/` | Kenet |
+| `mulakat/` | Mülakat Kartları |
 
 Add a new app: create `<slug>/index.html` (English slug) and link it from `index.html`.
