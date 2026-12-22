@@ -6,7 +6,8 @@ Privacy policies for the apps published under tazegullu.com. One folder per app;
 |---|---|
 | `yks/` | YKS Puan ve Tercih Asistanı |
 | `tripready/` | Packvana |
-| `kaskavo/` | Geode |
+| `geode/` | Geode |
+| `kaskavo/` | redirects to `geode/` |
 | `expense/` | Maaş Planım |
 | `solisa/` | Solisa |
 | `bordano/` | Bordano |
